@@ -1,0 +1,103 @@
+body {
+    text-shadow: 2px 2px 2px black;
+}
+
+#policeStation {
+    background-image: url(../images/background/policeStation.webp);
+}
+
+#courthouse {
+    background-image: url(../images/background/courthouse.webp);
+}
+
+#prisonFarm {
+    background-image: url(../images/background/prisonFarm.webp);
+}
+
+#orphanage {
+    background-image: url(../images/background/orphanage.webp);
+}
+
+#funPark {
+    background-image: url(../images/background/funPark.webp);
+}
+
+#toyFactory {
+    background-image: url(../images/background/toyFactory.webp);
+}
+
+#docks {
+    background-image: url(../images/background/docks.webp);
+}
+
+#downtown {
+    background-image: url(../images/background/downtown.webp);
+}
+
+#suburbs {
+    background-image: url(../images/background/suburbs.webp);
+}
+
+#shoppingMall {
+    background-image: url(../images/background/shoppingMall.webp);
+}
+
+#televisionStudio {
+    background-image: url(../images/background/televisionStudio.webp);
+}
+
+#resort {
+    background-image: url(../images/background/resort.webp);
+}
+
+.PA {
+    padding-top: 10px;
+    margin-bottom: 30px;
+}
+
+.envPA {
+    margin-bottom: 10px;
+}
+
+.bg {
+    height: 1700px;
+    position: relative;
+}
+
+.envImg {
+    height: 500px;
+}
+
+h3 {
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+.environment {
+    padding: 100px 0;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: sticky;
+    top: 0;
+}
+
+.content {
+    top: 25%;
+    position: sticky;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.envImg {
+    margin-right: 30px;
+}
+
+.trials li {
+    margin-top: 5px;
+    font-size: 22px;
+}
+
+.trials h3 {
+    text-decoration: underline;
+}

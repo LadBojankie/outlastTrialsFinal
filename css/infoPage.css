@@ -1,0 +1,41 @@
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.top p {
+    display: inline;
+    margin-left: 50px;
+    margin-bottom: 0;
+    width: 700px;
+}
+
+.top img {
+    height: 400px;
+    margin: 2px;
+}
+
+section p {
+    font-size: 18px;
+    width: 900px;
+    justify-self: center;
+    margin-bottom: 20px;
+}
+
+.subSection {
+    margin-bottom: 30px;
+}
+
+.tables {
+    justify-self: center;
+}
+
+caption {
+    font-size: 18px;
+}
+
+.tables table th,td {
+    padding: 5px 15px;
+}
